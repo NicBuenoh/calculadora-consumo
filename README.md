@@ -14,33 +14,6 @@ Programa de terminal, escrito em C++, que ajuda a responder três perguntas do d
 
 Os valores decimais podem ser digitados com vírgula ou ponto (`5,89` ou `5.89`).
 
-## Como compilar e executar
-
-Você precisa de um compilador C++, como o [MinGW-w64](https://www.mingw-w64.org/) no Windows ou o GCC no Linux.
-
-1. Clone o repositório:
-
-   ```bash
-   git clone https://github.com/NicBuenoh/calculadora-consumo.git
-   cd calculadora-consumo
-   ```
-
-2. Compile:
-
-   ```bash
-   g++ -Wall -Wextra -o calculadora calculadora_consumo.cpp
-   ```
-
-3. Execute:
-
-   ```bash
-   # Windows (PowerShell)
-   .\calculadora.exe
-
-   # Linux ou macOS
-   ./calculadora
-   ```
-
 ## Exemplo de uso
 
 ```text
@@ -54,22 +27,3 @@ Preco do combustivel (R$/l): 5,89
 Litros necessarios: 24.00
 Custo da viagem: R$ 141.36
 ```
-
-## Como os cálculos funcionam
-
-- **Litros para a viagem:** distância ÷ consumo
-- **Custo da viagem:** litros × preço do litro
-- **Autonomia:** (litros no tanque − reserva) × consumo, com mínimo de zero
-- **Etanol ou gasolina:** o etanol compensa quando custa menos que 70% do preço da gasolina
-
-## Limitações
-
-O programa ainda não valida as entradas. Informe sempre números válidos e um consumo maior que zero.
-
-## Tecnologias
-
-- C++ com as bibliotecas padrão `stdio.h` e `stdlib.h`
-
-## Licença
-
-Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
