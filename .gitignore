@@ -1,0 +1,6 @@
+# Arquivos gerados pela compilação
+*.exe
+*.o
+*.obj
+*.out
+calculadora
